@@ -4,8 +4,8 @@ Aplikasi panduan destinasi wisata Sumatera Utara berbasis Flutter.
 
 ## Identitas
 
-- Nama: **[isi nama mahasiswa]**
-- NIM: **4241250021** (disesuaikan dengan nama folder workspace; verifikasi sebelum dikumpulkan)
+- Nama:Zevan Irfandi Surbakti
+- NIM: 4241250021
 - Mata kuliah: Pemrograman Mobile
 - Pertemuan: 6
 
@@ -16,7 +16,6 @@ flutter pub get
 flutter run
 ```
 
-Jalankan pemeriksaan dengan `flutter analyze` dan `flutter test`.
 
 ## Fitur
 
@@ -34,14 +33,10 @@ Halaman detail memakai LayoutBuilder. Di bawah 700 dp, ilustrasi dan informasi d
 
 ## Bukti tampilan
 
-Ambil empat screenshot dari emulator/perangkat setelah aplikasi dijalankan, lalu simpan sebagai:
+<img width="1917" height="922" alt="image" src="https://github.com/user-attachments/assets/82fc821b-f310-4c9f-bc9c-73e90a8f1c11" />
+<img width="1912" height="912" alt="image" src="https://github.com/user-attachments/assets/b86622db-47eb-48cc-870e-ee9210745e40" />
+<img width="1916" height="910" alt="image" src="https://github.com/user-attachments/assets/7a9e3e2a-970d-42e1-bf27-7f2922142530" />
 
-- `screenshots/phone-daftar.png`
-- `screenshots/phone-detail.png`
-- `screenshots/tablet-daftar.png`
-- `screenshots/tablet-detail.png`
-
-Screenshot belum dibuat dari workspace ini.
 
 ## Penggunaan AI
 
